@@ -74,6 +74,16 @@ After import, open every step and confirm:
 
 If the agent asks a clarification or a turn ends without `step_complete_kandev`, the task stays in its current step. That is intentional. Answer or resume, then let it finish.
 
+## First task
+
+With the workspace, profiles and workflow from sections 3 and 4 in place, run one task end to end:
+
+1. In the workspace, choose the repository and the base branch for the task.
+2. Create the task and select the `Gated Coding` workflow. It starts at `Intake`.
+3. At `Intake`, the human writes the task description from `docs/task-template.md`, with verifiable acceptance items and exact test commands.
+4. Move the task to `Plan` only after the description is complete.
+5. Follow the task through `Plan -> Build -> Verify -> Human Gate -> Done`, using the per-step guidance in section 5.
+
 ## 6. Evidence and audit
 
 There is no `runs/` directory and no `verdict.json`. The record is:
